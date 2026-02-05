@@ -10,21 +10,22 @@ export default function NavBar() {
           <Link
             to="/"
             className="group flex items-center gap-3 cursor-pointer"
-            aria-label="paycheckconverter home"
+            aria-label="subscription cost calculator home"
           >
             <img
               src={logo}
-              alt="paycheckconverter"
+              alt="subscription cost calculator"
               className="h-10 w-10 sm:h-11 sm:w-11 object-contain"
               loading="eager"
               decoding="async"
             />
             <div className="text-left leading-tight">
               <div className="text-base font-bold text-white tracking-tight group-hover:text-sky-200">
-                PaycheckConverter<span className="text-sky-300">.com</span>
+                SubscriptionCostCalculator
+                <span className="text-sky-300">.com</span>
               </div>
               <div className="text-xs text-sky-200 font-semibold">
-                Take-home pay per paycheck
+                Total cost of your subscriptions
               </div>
             </div>
           </Link>

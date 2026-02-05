@@ -6,6 +6,7 @@ export default [
   route("privacy-policy", "routes/privacy-policy.tsx"),
   route("terms-of-service", "routes/terms-of-service.tsx"),
   route("cookies-policy", "routes/cookies-policy.tsx"),
+  route("contact", "routes/contact.tsx"),
 
   // Optionally, a 404 or fallback route
   route("*", "routes/not-found.tsx"),
